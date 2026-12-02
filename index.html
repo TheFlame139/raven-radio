@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><!-- The head is a container for information ABOUT the page.
+           Nothing in here appears on the page. The browser reads it, the visitor never sees it. -->
+
+	<!-- Which character set to use. Leave this out and apostrophes turn into garbage. -->
+	<meta charset="utf-8">
+	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
+	<title>Raven Radio Network</title>
+
+	<!-- STYLES: normalize first, then layout, then style.
+	     General to specific. When two rules clash, the later one wins. -->
+	<link rel="stylesheet" href="normalize.css"> <!-- Irons out browser default settings. -->
+	<link rel="stylesheet" href="layout.css"> <!-- This controls our structure and layout. -->
+	<link rel="stylesheet" href="style.css"> <!-- This is where we style the elements of the page. -->
+
+	<!-- FONTS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=SUSE:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">	
+
+</head>
+
+<body><!-- The body holds everything the visitor actually SEES. -->
+
+	<!-- HEADER: the strip along the top. It is the same on every page of the site,
+	     which is why it lives outside <main>. -->
+	<header class="container-full">
+		<nav class="main-nav">  
+                <ul class="logo">
+                     <li><a class="nav-link" href="programs.html">Programs</a></li> 
+                     <li><a class="nav-link" href="index.html">Concerts & Events</a></li> 
+				</ul>
+				<div>
+					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt=""></a></li>
+			    </div>
+				<ul class="logo-2">
+					 <li><a class="nav-link" href="news.html">News</a></li> 
+					 <li><a class="nav-link" href="about.html">About Us</a></li>
+                </ul>
+        </nav>
+	</header>
+
+	<!-- MAIN: everything between the header and the footer. This is the part that is
+	     actually THIS page. One <main> per page. -->
+	<main>
+
+		<!-- SECTION: one horizontal band of the page. Look at the mockup: every time the background colour changes, a new section starts. This page has five.
+
+		     From here on, every section has the same four levels:
+		         section  →  container  →  row  →  col
+		     The section is the band. The container holds the width. The row makes its
+		     children sit side by side. The columns are the things sitting side by side. -->
+
+		<!-- HERO SECTION: the first thing a visitor sees.
+		     One wide column, centred. 8 out of 12, pushed to the middle by row-justify-center. -->
+		<section class="section-padding">
+			<div class="container">
+
+				<div class="row row-justify-center">
+					<!-- DIV: a plain box with no meaning. The class is what gives it a job. -->
+					<div class="col col-lg-12 text-center">
+						<!-- h1 is the most important heading on the page. Only ever one per page. -->
+						<h1>We Play a Little Bit of Everything</h1>
+					</div>
+				</div><!-- row ends -->
+
+				<div class="row">
+					<div class="col col-lg-12">
+						<div class="hero-home">
+							
+							<div class="row row-justify-center row-justify-end">
+								<div class="player-container">
+									<div class="player-header">
+											<button class="play-btn">&#9654;</button>
+										<div class="time-info">
+											<span id="current-time">0:00/3:34</span>
+										</div>
+										<div class="volume-control">
+											<input type="range" min="0" max="100" value="80" class="volume-slider" id="volume-slider">
+											<span class="speaker-icon">&#x1F50A;</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+				</div><!-- row ends -->
+
+			</div><!-- container ends -->
+		</section>
+
+
+		<!-- FAVOURITE CUP SECTION: gold band in the mockup.
+		     Same shape as the hero. One wide centred column, this time 10 of 12. -->
+		<section class="section-padding background-brunswick-green">
+			<div class="container">
+				<div class="row row-align-center row-justify-between">
+					<div class="col col-lg-12 col-md-12 col-sm-12 align-small">
+						<h2 class="text-ottoman">Programs: Upcoming</h2>
+						<a href="programs.html" class="button-secondary">View More -></a>
+					</div>
+				</div><!-- row ends -->
+				<div class="row">
+
+					<!--Upcoming Card-->
+					<div class="col col-lg-3 col-md-6 col-sm-12">
+						<div class="upcoming-card">
+							<div class="upcoming-box">
+								<img class="upcoming-album" src="/images/album-img-1.jpg" alt="tame impala album art">
+							</div>
+							<div>
+								<p class="text-ottoman">Let it Happen</p>
+								<p class="text-ottoman">Tame Imapala</p>
+							</div>
+						</div>
+					</div>
+
+					<!--Upcoming Card-->
+					<div class="col col-lg-3 col-md-6 col-sm-12">
+						<div class="upcoming-card">
+							<div class="upcoming-box">
+								<img class="upcoming-album" src="/images/album-img-2.jpg" alt="Goo Goo Dolls album art">
+							</div>
+							<div>
+								<p class="text-ottoman">Slide</p>
+								<p class="text-ottoman">Goo Goo Dolls</p>
+							</div>
+						</div>
+					</div>
+
+					<!--Upcoming Card-->
+					<div class="col col-lg-3 col-md-6 col-sm-12">
+						<div class="upcoming-card">
+							<div class="upcoming-box">
+								<img class="upcoming-album" src="/images/album-img-3.jpg" alt="Radiohead album art">
+							</div>
+							<div>
+								<p class="text-ottoman">Creep</p>
+								<p class="text-ottoman">Radiohead</p>
+							</div>
+						</div>
+					</div>
+
+					<!--Upcoming Card-->
+					<div class="col col-lg-3 col-md-6 col-sm-12">
+						<div class="upcoming-card">
+							<div class="upcoming-box">
+								<img class="upcoming-album" src="/images/album-img-4.jpg" alt="Gary Numan album art">
+							</div>
+							<div>
+								<p class="text-ottoman">Cars</p>
+								<p class="text-ottoman">Gary Numan</p>
+							</div>
+						</div>
+					</div>
+					
+				</div>
+			</div><!-- container ends -->
+		</section>
+
+
+		<!-- KNOWN FOR SECTION: the three cards.
+		     Look at columns 1, 2 and 3 below. They are the SAME block written three times with different words. Write one, get it right, then copy it.
+
+		     Two rows here: a full-width heading, then three equal columns.
+		     Three columns of 4 add up to 12. They always add up to 12. -->
+		<section class="section-padding">
+			<div class="container">
+				<!-- ROW -->
+				<div class="row">
+					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<h2>about</h2>
+					</div>
+				</div><!-- row ends -->
+
+				<!-- ROW -->
+				<div class="row">
+					<div class="col col-lg-5 col-md-12 col-sm-12">
+						<p class="alignment">Here at the raven we play a little bit of everything along with quality fresh Indigenous entertainment. <br><br><br><br>We are community first and make sure your voice is heard!</p>
+						<a class="button"> View More -></a>
+					</div>
+					<div class="col col-lg-7 col-md-12 col-sm-12">
+						<img class="img-full" src="images/rr-about-img.png" alt="raven radio about image">
+					</div>
+					
+				</div><!-- row ends -->
+
+			</div><!-- container ends -->
+		</section>
+
+
+		<!-- VISIT US SECTION. The id="visit" is what the Visit Us buttons jump to.
+		     An id can only be used once per page. A class can be used as often as you like.
+
+		     Two UNEQUAL columns this time: 5 and 7. Still adds up to 12.
+		     row-align-center lines them up vertically in the middle of each other. -->
+		<section class="section-padding background-brunswick-green">
+			<div class="container">
+				<!-- ROW -->
+				<div class="row">
+					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<h2 class="text-ottoman">concerts & events</h2>
+					</div>
+				</div><!-- row ends -->
+
+				<!-- ROW -->
+				<div class="row">
+					<div class="col col-lg-7 col-md-12 col-sm-12">
+						<img class="img-full" src="images/concerts.png" alt="raven radio about image">
+					</div>
+					<div class="col col-lg-5 col-md-12 col-sm-12">
+						<p class="alignment text-ottoman">Here at the raven we play a little bit of everything along with quality fresh Indigenous entertainment. <br><br><br><br>We are community first and make sure your voice is heard!</p>
+						<a class="button-secondary"> View More -></a>
+					</div>
+				</div><!-- row ends -->
+			</div><!-- container ends -->
+		</section>
+
+
+		<!-- TESTIMONIALS SECTION: maroon band in the mockup.
+		     text-white goes on EACH element that needs it, not on the section.
+		     A colour inherited from a parent loses to a rule that targets the element directly, and h2 already has a colour of its own. -->
+		<section class="section-padding background-maroon-light">
+			<div class="container">
+				<div class="row row-align-center row-justify-between">
+					<div class="col col-lg-12 col-md-12 col-sm-12 align-small">
+						<h2>news</h2>
+						<a class="button">View More -></a>
+					</div>
+				</div>
+
+				<div class="grid-news">
+					
+
+					<div class="news-clip divider">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-1.png" alt="news image of polling location">
+						</div>
+						<p>It's referendum day in Alberta, polls are open until 8pm</p>
+					</div>
+
+					<div class="news-clip divider">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-2.png" alt="news image of polling location">
+						</div>
+						<p>Intersection Reopens along Capital Line South LRT Extension</p>
+					</div>
+
+					<div class="news-clip">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-3.png" alt="news image of polling location">
+						</div>
+						<p>Elk Island National Park Reopens Bison Loop Road</p>
+					</div>
+
+					<div class="news-clip divider">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-4.png" alt="news image of polling location">
+						</div>
+						<p>Construction complete on Enoch Recovery Community</p>
+					</div>
+
+					<div class="news-clip divider">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-5.png" alt="news image of polling location">
+						</div>
+						<p>Residents Encouraged to take transit for Edmonton Folk Music Festival</p>
+					</div>
+
+					<div class="news-clip">
+						<div class="news-img-wrap">
+							<img class="news-img" src="images/alberta-news-6.png" alt="news image of polling location">
+						</div>
+						<p>Edmonton Receives Storm Recovery Support from Calgary</p>
+					</div>
+				</div>
+				
+				
+
+			</div><!-- container ends -->
+		</section>
+
+	</main>
+
+
+	<!-- FOOTER: three equal columns. Same shape as the known for section,
+	     4 + 4 + 4 = 12. The footer sits outside <main> because it repeats
+	     on every page, exactly like the header. -->
+	<footer class="background-aztec">
+        <section class="section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col col-lg-12 col-md-12 col-sm-12">
+                        <h4 class="text-surf-crest">Want To Talk?</h4>
+                    </div>
+				</div>	
+
+				<div class="row icons">
+					<div class="col col-lg-2 col-md-6 col-sm-6">
+						<p><img class="footer-icon" alt="" src="images/phone.svg"> 780-496-7717</p> 
+						<p><img class="footer-icon" alt="" src="images/location.svg"> 304 Main St Wellington, ON K0K 3L0</p>
+					</div>
+
+					<div class="col col-lg-8 col-md-6 col-sm-6">
+						<p><img class="footer-icon" alt="" src="images/tiktok.svg"> 89.3.theraven</p>
+						<p><img class="footer-icon" alt="" src="images/facebook.svg"> 893TheRaven</p>
+						<p><img class="footer-icon" alt="" src="images/instagram.svg"> 89.3theraven</p>
+						<p><img class="footer-icon" alt="" src="images/x.svg"> 893theraven</p>
+					</div>
+
+					<div class="col col-lg-2 col-md-12 col-sm-12 text-ottoman">
+						<a href=""><p>Home</p></a>
+						<a href=""><p>Programs</p></a>
+						<a href=""><p>Concerts and Events</p></a>
+						<a href=""><p>News</p></a>
+						<a href=""><p>About Us</p></a>
+					</div>
+				</div>
+
+				<div class="row row-align-center row row-justify-between">
+					<div class="col col-lg-10 col-md-6 col-sm-6">
+						<p>© 2026. All rights reserved</p> <!--Footer Content-->
+					</div>
+
+					<div class="col col-lg-2 col-md-6 col-sm-6">
+						<a href="#" class="nav-link">Privacy Policy |</a>
+						<a href="#" class="nav-link">Terms</a>
+					</div>
+				</div>
+
+            </div>
+        </section>
+    </footer>
+
+</body>
+</html>
