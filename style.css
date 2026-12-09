@@ -816,7 +816,7 @@ nav li {
         display: flex;
     }
 
-    .mobile-logo{
+    .mobile-logo, .mobile-logo img{
         display: flex;
     }
 
@@ -889,7 +889,7 @@ nav li {
         display: flex;
     }
 
-    .mobile-logo{
+    .mobile-logo, .mobile-logo img{
         display: flex;
     }
 
