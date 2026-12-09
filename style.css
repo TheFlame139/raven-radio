@@ -738,7 +738,7 @@ nav li {
 
     .grid-music {
         grid-template-columns: repeat(3, 1fr);
-        column-gap: 20%;
+        column-gap: 40px;
     }
 
     .test-img{
@@ -749,7 +749,7 @@ nav li {
     .hide{display: none;}
 
     .music-img-wrap {
-        min-width: 75%;
+        min-width: 50%;
     }
 
     .grid-schedule-header {
