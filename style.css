@@ -647,7 +647,7 @@ nav li {
     border-radius: 2px;
 }
 
-.mobile-logo{
+.mobile-logo, .mobile-logo img{
     display: none;
 }
 
