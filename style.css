@@ -24,6 +24,10 @@ footer p, footer li, footer h4 footer a {
 
 }
 
+a {
+    text-decoration: none;
+}
+
 
 
 
@@ -822,6 +826,8 @@ nav li {
 
     .mobile-logo img{
         display: block;
+        width: 261px; 
+        height: auto;
     }
 
     .mobile{
@@ -899,6 +905,8 @@ nav li {
 
     .mobile-logo img{
         display: block;
+        width: 140px; 
+        height: auto;
     }
 
     .mobile{
