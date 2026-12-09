@@ -64,14 +64,6 @@ h2 {
 }
 
 h3 {
-    font-size: 48px;
-    font-weight: 700;
-    letter-spacing: 0px;
-    color: #0E1E1B;
-
-}
-
-h4 {
     font-size: 32px;
     font-weight: 700;
     letter-spacing: 0px;
@@ -159,6 +151,7 @@ nav, li{
     object-position: center;
     width: 100%;
     height: 100%;
+    min-width: 50%;
 }
 
 .contact-card{
@@ -192,6 +185,10 @@ nav, li{
     margin-top: -35px; /* Pulls the box up over the bottom of the photo */
     padding-top: 45px; /* Pushes your text down so the angle doesn't cut it off */
     clip-path: polygon(0 35px, 100% 0, 100% 100%, 0 100%);
+}
+
+.text-wrap{
+    overflow-wrap: anywhere;
 }
 
 .border{
@@ -286,6 +283,7 @@ nav li {
     background-color: #0E1E1B;
     text-decoration: none;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 .line-break {
@@ -335,17 +333,6 @@ nav li {
     gap: 24px;
 }
 
-
-
-.hero-img {
-    position: relative;
-    background-image: url(images/rise-coffee-1.jpg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 600px;
-}
-
 .hero-img-about {
     position: relative;
     background-image: url(images/hero-home.jpg);
@@ -362,6 +349,10 @@ nav li {
     background-position: center;
     background-repeat: no-repeat;
     height: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
 
 }
 
@@ -477,6 +468,7 @@ nav li {
     aspect-ratio: 5/5;
     border-radius: 30px;
     overflow: hidden;
+    min-width: 15%;
 }
 
 .news-img {
@@ -497,6 +489,7 @@ nav li {
     aspect-ratio: 5/5;
     border-radius: 20px;
     overflow: hidden;
+    min-width: 40%;
 }
 
 .music-img{
@@ -637,13 +630,99 @@ nav li {
     display: none;
 }
 
+/**HAMBURGER MOBILE MENU**/
 
+.hamburger {
+    display: none;
+    width: 32px;
+    height: 24px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hamburger-bar {
+    width: 100%;
+    height: 4px;
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+.mobile-logo{
+    display: none;
+}
+
+.player-label{ 
+    width: 0px;
+    height: 0px;
+    padding: 0;
+    margin: -1px;
+}
+
+
+.listen-live {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #C8E3CF;
+  color: #0E1E1B;
+  padding: 5px 10px 5px 6px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.live-dot {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #E52521;
+  border-radius: 50%;
+  display: block;
+  
+}
+
+.about-hero-margin{
+    margin-top: 0px;
+}
+
+.translation{
+    transform: translateY(-100px);
+
+}
+
+.align-small {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+
+@media screen and (max-width: 1404px) and (min-width: 1280px) { 
+    .grid-schedule-header {
+        grid-template-columns: repeat(8, 120px);
+    }
+
+    .grid-schedule-header{
+        overflow-x: auto;
+    }
+
+    .schedule-content p{
+        white-space: nowrap;
+    }
+}
 
 
 @media screen and (max-width: 1279px) and (min-width: 769px) { 
+    h1 {font-size: 60px;}
     h2 {font-size: 48px;}
-    h4 {font-size: 28px;}
+    h3 {font-size: 28px;}
     p {font-size: 16px;}
+
+    .col {margin-top: 20px;}
+
+    .about-hero-margin{
+        margin-top: 0px;
+    }
 
     .grid-news {grid-template-columns: repeat(2, 1fr);}
     .divider {border: transparent;}
@@ -654,20 +733,35 @@ nav li {
         column-gap: 20%;
     }
 
+    .test-img{
+        display: flex;
+        align-items: center;
+    }
+
     .hide{display: none;}
 
     .music-img-wrap {
-        width: 40%;
+        min-width: 75%;
     }
 
+    .grid-schedule-header {
+        grid-template-columns: repeat(8, 120px);
+    }
+
+    .grid-schedule-header{
+        overflow-x: auto;
+    }
+
+    .schedule-content p{
+        white-space: nowrap;
+    }
     
 
-   
 
 
 }
 
-@media screen and (max-width: 768px) and (min-width: 461px) {
+@media screen and (max-width: 768px) and (min-width: 481px) {
     h1 {font-size: 56px;}
     h2 {font-size: 40px;}
     h3 {font-size: 28px;}
@@ -678,12 +772,26 @@ nav li {
     .dark-mode .divider {border: transparent;}
     .col {margin-top: 40px;}
 
+    .about-hero-margin{
+        margin-top: 0px;
+    }
+
     .grid-music{
         grid-template-columns: repeat(2, 1fr);
         column-gap: 20px;
     }
 
-    
+    .grid-schedule-header {
+        grid-template-columns: repeat(8, 120px);
+    }
+
+    .grid-schedule-header{
+        overflow-x: auto;
+    }
+
+    .schedule-content p{
+        white-space: nowrap;
+    }
 
    
 
@@ -696,6 +804,30 @@ nav li {
     .news-img-wrap{
         width: 25%;
 
+    }
+    
+    header .logo,
+    header .logo-2,
+    header .main-nav {
+    display: none;
+    }
+
+    .hamburger{
+        display: flex;
+    }
+
+    .mobile-logo{
+        display: flex;
+    }
+
+    .mobile{
+        display: flex;
+    }
+
+    header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
     }
 
     
@@ -712,12 +844,25 @@ nav li {
     .dark-mode .divider {border: transparent;}
     .col {margin-top: 40px;}
 
+    .about-hero-margin{
+        margin-top: 0px;
+    }
+
     .grid-schedule-header{
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .schedule-filler {
-        display: block;
+
+    .grid-schedule-header {
+        grid-template-columns: repeat(8, 120px);
+    }
+
+    .grid-schedule-header{
+        overflow-x: auto;
+    }
+
+    .schedule-content p{
+        white-space: nowrap;
     }
 
 
@@ -733,75 +878,31 @@ nav li {
         flex-direction: column-reverse;
     }
 
-    .align-small {
+    
+    header .logo,
+    header .logo-2,
+    header .main-nav {
+    display: none;
+    }
+
+    .hamburger{
         display: flex;
-        flex-direction: row;
+    }
+
+    .mobile-logo{
+        display: flex;
+    }
+
+    .mobile{
+        display: flex;
+    }
+
+    header{
+        display: flex;
         align-items: center;
         justify-content: space-between;
     }
-
-    .schedule-hide{
-        display: none;
-    }
     
     
 }
-
-/*
-.grid-schedule-header {
-        grid-auto-flow: column;
-        grid-template-rows: repeat(8, auto);
-        grid-template-columns: max-content 1fr;
-        gap: 12px;
-    }
-
-.schedule-header {
-        padding: 12px 16px;
-    }
-
-    .schedule-content {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 10px 6px;
-        padding: 12px;
-        text-align: center;
-        font-size: 0.8rem;
-    }
-
-    .schedule-header p,
-    .schedule-content p {
-        margin: 0;
-        white-space: nowrap;
-    } 
-    
-**/
-
-
-/*
-@media (max-width: 480px) {
-  .player-container {
-    max-width: 100%;
-    height: 100%;
-    max-height: 100%;
-    border-radius: 0;
-    border: none;
-    box-shadow: none;
-    background: linear-gradient(180deg, #232731 0%, #1a1d24 100%);
-  }
-  
-  .player-header {
-    padding: 8px 12px;
-    gap: 8px;
-  }
-  .volume-control {
-    gap: 5px;
-  }
-  .play-btn {
-    width: 55px;
-    height: 55px;
-    font-size: 24px;
-  }
-}
-**/
-
 

@@ -8,7 +8,7 @@
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
-	<title>Raven Radio Network</title>
+	<title>Raven Radio: About Us</title>
 
 	<!-- STYLES: normalize first, then layout, then style.
 	     General to specific. When two rules clash, the later one wins. -->
@@ -27,20 +27,31 @@
 
 	<!-- HEADER: the strip along the top. It is the same on every page of the site,
 	     which is why it lives outside <main>. -->
-	<header class="container-full">
+	<header class="container-full mobile">
+		
+		<div class="mobile-logo">
+			<img alt="" src="images/mobile-logo.svg">
+		</div>
+
 		<nav class="main-nav">  
                 <ul class="logo">
                      <li><a class="nav-link" href="programs.html">Programs</a></li> 
-                     <li><a class="nav-link" href="index.html">Concerts & Events</a></li> 
+                     <li><a class="nav-link" href="">Concerts & Events</a></li> 
 				</ul>
 				<div>
-					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt=""></a></li>
+					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt="raven radio logo"></a></li>
 			    </div>
 				<ul class="logo-2">
 					 <li><a class="nav-link" href="news.html">News</a></li> 
 					 <li><a class="nav-link" href="about.html">About Us</a></li>
                 </ul>
-        </nav>
+		</nav>
+
+		<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>	
+        </div>
 	</header>
 
 	<!-- MAIN: everything between the header and the footer. This is the part that is
@@ -59,8 +70,8 @@
 		<section>
             <div class="container-full">
 				<div class="row">
-					<div class="col col-lg-12 col-md-12 col-sm-12">
-						<div class="hero-home">
+					<div class="col col-lg-12 col-md-12 col-sm-12 about-hero-margin">
+						<div class="hero-img-about">
 							<h1 class="heading-about">Connect</h1>
 						</div>
 					</div>
@@ -73,12 +84,12 @@
 
 				<!-- ROW -->
 				<div class="row">
-					<div class="col col-lg-6 col-md-12 col-sm-12">
+					<div class="col col-lg-6 col-md-12 col-sm-12 test-img">
 						<img class="img-full" src="images/ravens.jpg" alt="image of 3 ravens">
 					</div>
 					<div class="col col-lg-6 col-md-12 col-sm-12">
                         <h2 class="text-ottoman">About</h2>
-						<p class="alignment text-ottoman">Here at the Raven we strive for the finest radio content.  We offer fantastic radio that plays a little bit of everything, along with exclusive Indigenous content. <br><br>We are locals to Edmonton and as such offer local news and sports content as well as upcoming events and concerts that can be you can win contests to. <br><br>Miss anything? find our saved versions on the sight!</p>
+						<p class="alignment text-ottoman">Here at the Raven we strive for the finest radio content.  We offer fantastic radio that plays a little bit of everything, along with exclusive Indigenous content. <br><br>We are locals to Edmonton and as such offer local news and sports content as well as upcoming events and concerts that can attend, and even have the chance to win concerts tickets. <br><br>Miss anything? find our saved versions on our sight!</p>
 					</div>
 				</div><!-- row ends -->
 			</div><!-- container ends -->
@@ -100,12 +111,12 @@
 					<div class="col col-lg-4 col-ml-6 col-md-12 col-sm-12">
 						<div class="contact-card">
 							<div class="contact-img-wrap">
-								<img class="contact-img" src="/images/team-member-1.jpg" alt="tame impala album art">
+								<img class="contact-img" src="images/team-member-1.jpg" alt="Image of Brooklin Brittain">
 							</div>
 							<div class="text-box">
-								<h4 class="text-ottoman">Brooklin Brittain</h4>
+								<h3 class="text-ottoman">Brooklin Brittain</h3>
 								<p class="text-ottoman">Music Director</p>
-                                <p class="text-ottoman">Brooklin@windspeakermedia.com</p>
+                                <p class="text-ottoman text-wrap">Brooklin@windspeakermedia.com</p>
 							</div>
 						</div>
 					</div>
@@ -114,12 +125,12 @@
 					<div class="col col-lg-4 col-ml-6 col-md-12 col-sm-12">
 						<div class="contact-card">
 							<div class="contact-img-wrap">
-								<img class="contact-img" src="/images/team-member-2.jpg" alt="tame impala album art">
+								<img class="contact-img" src="images/team-member-2.jpg" alt="Image of Paige Desjarlais">
 							</div>
 							<div class="text-box">
-								<h4 class="text-ottoman">Paige Desjarlais</h4>
+								<h3 class="text-ottoman">Paige Desjarlais</h3>
 								<p class="text-ottoman">Promotions</p>
-                                <p class="text-ottoman">paige.desjarlais@windspeakermedia.com</p>
+                                <p class="text-ottoman text-wrap">paige.desjarlais@windspeakermedia.com</p>
 							</div>
 						</div>
 					</div>
@@ -128,10 +139,10 @@
 					<div class="col col-lg-4 col-ml-6 col-md-12 col-sm-12">
 						<div class="contact-card">
 							<div class="contact-img-wrap">
-								<img class="contact-img" src="/images/team-member-3.jpg" alt="tame impala album art">
+								<img class="contact-img" src="images/team-member-3.jpg" alt="Image of Jeremy Harpe">
 							</div>
 							<div class="text-box">
-								<h4 class="text-ottoman">Jeremy Harpe</h4>
+								<h3 class="text-ottoman">Jeremy Harpe</h3>
 								<p class="text-ottoman">Program Director</p>
                                 <p class="text-ottoman">jeremy@cfweradio.ca</p>
 							</div>
@@ -149,15 +160,15 @@
 		<section class="section-padding background-brunswick-green">
 			<div class="container">
 				<div class="row">
-                    <div class="col col-lg-5 col-ml-6 col-md-12 col-sm-12">
+                    <div class="col col-lg-5 col-ml-5 col-md-12 col-sm-12">
                         <h2 class="text-ottoman alignment">Where To Find Us</h2>
-                        <h4 class="text-ottoman">location</h4>
+                        <h3 class="text-ottoman">location</h3>
                         <p class="text-ottoman">13245 – 146 Street NW Edmonton, AB T5L 4S8</p>
-                        <h4 class="text-ottoman">Raven Studio & Contest Line</h4>
+                        <h3 class="text-ottoman">Raven Studio & Contest Line</h3>
                         <p class="text-ottoman">780-496-7717</p>
                     </div>
-                    <div class="col col-lg-7 col-ml-6 col-md-12 col-sm-12">
-                        <img class="img-full border" src="images/map.jpg">
+                    <div class="col col-lg-7 col-ml-7 col-md-12 col-sm-12 test-img">
+                        <img class="img-full border" src="images/map.jpg" alt="image of raven radios location on google maps">
                     </div>
                 </div>
 			</div><!-- container ends -->
@@ -174,14 +185,14 @@
             <div class="container">
                 <div class="row">
                     <div class="col col-lg-12 col-md-12 col-sm-12">
-                        <h4 class="text-surf-crest">Want To Talk?</h4>
+                        <h3 class="text-surf-crest">Want To Talk?</h3>
                     </div>
 				</div>	
 
 				<div class="row icons">
 					<div class="col col-lg-2 col-md-6 col-sm-6">
 						<p><img class="footer-icon" alt="" src="images/phone.svg"> 780-496-7717</p> 
-						<p><img class="footer-icon" alt="" src="images/location.svg"> 304 Main St Wellington, ON K0K 3L0</p>
+						<p><img class="footer-icon" alt="" src="images/location.svg">13245 – 146 Street NW Edmonton, AB T5L 4S8</p>
 					</div>
 
 					<div class="col col-lg-8 col-md-6 col-sm-6">
@@ -192,11 +203,11 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-12 col-sm-12 text-ottoman">
-						<a href=""><p>Home</p></a>
-						<a href=""><p>Programs</p></a>
+						<a href="index.html"><p>Home</p></a>
+						<a href="programs.html"><p>Programs</p></a>
 						<a href=""><p>Concerts and Events</p></a>
-						<a href=""><p>News</p></a>
-						<a href=""><p>About Us</p></a>
+						<a href="news.html"><p>News</p></a>
+						<a href="about.html"><p>About Us</p></a>
 					</div>
 				</div>
 
@@ -206,8 +217,8 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-6 col-sm-6">
-						<a href="#" class="nav-link">Privacy Policy |</a>
-						<a href="#" class="nav-link">Terms</a>
+						<a href="" class="nav-link">Privacy Policy |</a>
+						<a href="" class="nav-link">Terms</a>
 					</div>
 				</div>
 

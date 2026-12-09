@@ -9,7 +9,7 @@
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
-	<title>Raven Radio Network</title>
+	<title>Raven Radio: Programs</title>
 
 	<!-- STYLES: normalize first, then layout, then style.
 	     General to specific. When two rules clash, the later one wins. -->
@@ -28,20 +28,31 @@
 
 	<!-- HEADER: the strip along the top. It is the same on every page of the site,
 	     which is why it lives outside <main>. -->
-	<header class="container-full">
+	<header class="container-full mobile">
+		
+		<div class="mobile-logo">
+			<img alt="" src="images/mobile-logo.svg">
+		</div>
+
 		<nav class="main-nav">  
                 <ul class="logo">
                      <li><a class="nav-link" href="programs.html">Programs</a></li> 
-                     <li><a class="nav-link" href="index.html">Concerts & Events</a></li> 
+                     <li><a class="nav-link" href="">Concerts & Events</a></li> 
 				</ul>
 				<div>
-					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt=""></a></li>
+					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt="raven radio logo"></a></li>
 			    </div>
 				<ul class="logo-2">
 					 <li><a class="nav-link" href="news.html">News</a></li> 
 					 <li><a class="nav-link" href="about.html">About Us</a></li>
                 </ul>
-        </nav>
+		</nav>
+
+		<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>	
+        </div>
 	</header>
 
 
@@ -50,7 +61,7 @@
 					<div class="col col-lg-12">
 						<div class="row row-justify-between row-align-center align-small">
 							<h1 class="text-ottoman">Programs: Upcoming</h1>
-							<a class="button-secondary">View More -></a>
+							<a href="programs.html" class="button">View More -></a>
 						</div>
 					</div>
 				
@@ -60,7 +71,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-1.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-1.jpg" alt="Album cover for Tame Impala">
 						</div>
 						<div class="music-content">
 							<p>Tame Impala</p>
@@ -70,7 +81,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-2.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-2.jpg" alt="Album cover for Goo Goo Dolls">
 						</div>
 						<div class="music-content">
 							<p>Goo Goo Dolls</p>
@@ -80,7 +91,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-3.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-3.jpg" alt="Album cover for Radiohead">
 						</div>
 						<div class="music-content">
 							<p>Radiohead</p>
@@ -90,7 +101,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-4.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-4.jpg" alt="Album cover for Gary Numan">
 						</div>
 						<div class="music-content">
 							<p>Gary Numan</p>
@@ -100,7 +111,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-5.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-5.jpg" alt="Album cover for Billy Idol">
 						</div>
 						<div class="music-content">
 							<p>Billy Idol</p>
@@ -110,7 +121,7 @@
 
 					<div class="music-clip">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-6.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-6.jpg" alt="Album cover for The Beatles">
 						</div>
 						<div class="music-content">
 							<p>The Beatles</p>
@@ -120,7 +131,7 @@
 
                     <div class="music-clip hide">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-7.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-7.jpg" alt="Album cover for Coldplay">
 						</div>
 						<div class="music-content">
 							<p>Coldplay</p>
@@ -130,7 +141,7 @@
 
                     <div class="music-clip hide">
 						<div class="music-img-wrap">
-							<img class="music-img" src="images/album-img-8.jpg" alt="news image of polling location">
+							<img class="music-img" src="images/album-img-8.jpg" alt="Album cover for Rihanna">
 						</div>
 						<div class="music-content">
 							<p>Rihanna</p>
@@ -158,7 +169,7 @@
 						<a class="button">View More -></a>
 					</div>
 					<div class="col col-lg-4 col-ml-5 col-md-8 col-sm-12">
-						<img class="audio-img" src="images/player-img-2.jpg">
+						<img class="audio-img" src="images/player-img-2.jpg" alt="Voices of Our People cover image art">
 						<div class="player-container">
 								<div class="player-header">
 									<button class="play-btn">&#9654;</button>
@@ -193,7 +204,7 @@
                     </div>
 
 					<div class="schedule-header schedule-filler">
-                        <p id="Date"></p>
+                        <p id="Date">Monday</p>
                     </div>
 
                     <div class="schedule-header schedule-hide">
@@ -345,7 +356,7 @@
 						<a class="button">View More -></a>
 					</div>
 					<div class="col col-lg-4 col-ml-5 col-md-8 col-sm-12">
-						<img class="audio-img" src="images/player-img-3.jpg">
+						<img class="audio-img" src="images/player-img-3.jpg" alt="In The Presence of Giants Interview cover image">
 						<div class="player-container">
 								<div class="player-header">
 									<button class="play-btn">&#9654;</button>
@@ -365,19 +376,19 @@
 
     </body>
 
-    <footer class="background-aztec">
+    	<footer class="background-aztec">
         <section class="section-padding">
             <div class="container">
                 <div class="row">
                     <div class="col col-lg-12 col-md-12 col-sm-12">
-                        <h4 class="text-surf-crest">Want To Talk?</h4>
+                        <h3 class="text-surf-crest">Want To Talk?</h3>
                     </div>
 				</div>	
 
 				<div class="row icons">
 					<div class="col col-lg-2 col-md-6 col-sm-6">
 						<p><img class="footer-icon" alt="" src="images/phone.svg"> 780-496-7717</p> 
-						<p><img class="footer-icon" alt="" src="images/location.svg"> 304 Main St Wellington, ON K0K 3L0</p>
+						<p><img class="footer-icon" alt="" src="images/location.svg">13245 – 146 Street NW Edmonton, AB T5L 4S8</p>
 					</div>
 
 					<div class="col col-lg-8 col-md-6 col-sm-6">
@@ -388,11 +399,11 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-12 col-sm-12 text-ottoman">
-						<a href=""><p>Home</p></a>
-						<a href=""><p>Programs</p></a>
+						<a href="index.html"><p>Home</p></a>
+						<a href="programs.html"><p>Programs</p></a>
 						<a href=""><p>Concerts and Events</p></a>
-						<a href=""><p>News</p></a>
-						<a href=""><p>About Us</p></a>
+						<a href="news.html"><p>News</p></a>
+						<a href="about.html"><p>About Us</p></a>
 					</div>
 				</div>
 
@@ -402,8 +413,8 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-6 col-sm-6">
-						<a href="#" class="nav-link">Privacy Policy |</a>
-						<a href="#" class="nav-link">Terms</a>
+						<a href="" class="nav-link">Privacy Policy |</a>
+						<a href="" class="nav-link">Terms</a>
 					</div>
 				</div>
 

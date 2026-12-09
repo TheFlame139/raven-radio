@@ -27,20 +27,31 @@
 
 	<!-- HEADER: the strip along the top. It is the same on every page of the site,
 	     which is why it lives outside <main>. -->
-	<header class="container-full">
+	<header class="container-full mobile">
+		
+		<div class="mobile-logo">
+			<img alt="" src="images/mobile-logo.svg">
+		</div>
+
 		<nav class="main-nav">  
                 <ul class="logo">
                      <li><a class="nav-link" href="programs.html">Programs</a></li> 
-                     <li><a class="nav-link" href="index.html">Concerts & Events</a></li> 
+                     <li><a class="nav-link" href="">Concerts & Events</a></li> 
 				</ul>
 				<div>
-					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt=""></a></li>
+					 <li><a href="index.html"><img class="img-full" src="images/logo.svg" alt="raven radio logo"></a></li>
 			    </div>
 				<ul class="logo-2">
 					 <li><a class="nav-link" href="news.html">News</a></li> 
 					 <li><a class="nav-link" href="about.html">About Us</a></li>
                 </ul>
-        </nav>
+		</nav>
+
+		<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>	
+        </div>
 	</header>
 
 	<!-- MAIN: everything between the header and the footer. This is the part that is
@@ -70,20 +81,30 @@
 				<div class="row">
 					<div class="col col-lg-12">
 						<div class="hero-home">
-							
-							<div class="row row-justify-center row-justify-end">
+							<div class="row row-justify-center row-justify-end translation">
+
+
+								<div class="listen-live">
+									<span class="live-dot"></span>
+									<span>Listen Live</span>
+								</div>
+	
+
 								<div class="player-container">
 									<div class="player-header">
-											<button class="play-btn">&#9654;</button>
+											<label class="player-label" for="playButton">Play</label>
+											<button class="play-btn" id="playButton">&#9654;</button>
 										<div class="time-info">
 											<span id="current-time">0:00/3:34</span>
 										</div>
 										<div class="volume-control">
-											<input type="range" min="0" max="100" value="80" class="volume-slider" id="volume-slider">
+											<label class="player-label" for="volumeSlider">Volume</label>
+											<input type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider">
 											<span class="speaker-icon">&#x1F50A;</span>
 										</div>
 									</div>
 								</div>
+
 							</div>
 							
 						</div>
@@ -114,7 +135,7 @@
 							</div>
 							<div>
 								<p class="text-ottoman">Let it Happen</p>
-								<p class="text-ottoman">Tame Imapala</p>
+								<p class="text-ottoman">Tame Impala</p>
 							</div>
 						</div>
 					</div>
@@ -210,10 +231,10 @@
 				<!-- ROW -->
 				<div class="row">
 					<div class="col col-lg-7 col-md-12 col-sm-12">
-						<img class="img-full" src="images/concerts.png" alt="raven radio about image">
+						<img class="img-full" src="images/concerts.png" alt="raven radio concerts and events image">
 					</div>
 					<div class="col col-lg-5 col-md-12 col-sm-12">
-						<p class="alignment text-ottoman">Here at the raven we play a little bit of everything along with quality fresh Indigenous entertainment. <br><br><br><br>We are community first and make sure your voice is heard!</p>
+						<p class="alignment text-ottoman">Wondering what are the latest concerts and events are on going in Alberta?<br><br><br>Look no further! We have all the information you will need.</p>
 						<a class="button-secondary"> View More -></a>
 					</div>
 				</div><!-- row ends -->
@@ -245,35 +266,35 @@
 
 					<div class="news-clip divider">
 						<div class="news-img-wrap">
-							<img class="news-img" src="images/alberta-news-2.png" alt="news image of polling location">
+							<img class="news-img" src="images/alberta-news-2.png" alt="news image of cars on road with construction">
 						</div>
 						<p>Intersection Reopens along Capital Line South LRT Extension</p>
 					</div>
 
 					<div class="news-clip">
 						<div class="news-img-wrap">
-							<img class="news-img" src="images/alberta-news-3.png" alt="news image of polling location">
+							<img class="news-img" src="images/alberta-news-3.png" alt="news image of Elk Island park sign">
 						</div>
 						<p>Elk Island National Park Reopens Bison Loop Road</p>
 					</div>
 
 					<div class="news-clip divider">
 						<div class="news-img-wrap">
-							<img class="news-img" src="images/alberta-news-4.png" alt="news image of polling location">
+							<img class="news-img" src="images/alberta-news-4.png" alt="news image of Enoch Community centred">
 						</div>
 						<p>Construction complete on Enoch Recovery Community</p>
 					</div>
 
 					<div class="news-clip divider">
 						<div class="news-img-wrap">
-							<img class="news-img" src="images/alberta-news-5.png" alt="news image of polling location">
+							<img class="news-img" src="images/alberta-news-5.png" alt="news image of ETS LRT">
 						</div>
 						<p>Residents Encouraged to take transit for Edmonton Folk Music Festival</p>
 					</div>
 
 					<div class="news-clip">
 						<div class="news-img-wrap">
-							<img class="news-img" src="images/alberta-news-6.png" alt="news image of polling location">
+							<img class="news-img" src="images/alberta-news-6.png" alt="news image of pine tree">
 						</div>
 						<p>Edmonton Receives Storm Recovery Support from Calgary</p>
 					</div>
@@ -290,19 +311,19 @@
 	<!-- FOOTER: three equal columns. Same shape as the known for section,
 	     4 + 4 + 4 = 12. The footer sits outside <main> because it repeats
 	     on every page, exactly like the header. -->
-	<footer class="background-aztec">
+		<footer class="background-aztec">
         <section class="section-padding">
             <div class="container">
                 <div class="row">
                     <div class="col col-lg-12 col-md-12 col-sm-12">
-                        <h4 class="text-surf-crest">Want To Talk?</h4>
+                        <h3 class="text-surf-crest">Want To Talk?</h3>
                     </div>
 				</div>	
 
 				<div class="row icons">
 					<div class="col col-lg-2 col-md-6 col-sm-6">
 						<p><img class="footer-icon" alt="" src="images/phone.svg"> 780-496-7717</p> 
-						<p><img class="footer-icon" alt="" src="images/location.svg"> 304 Main St Wellington, ON K0K 3L0</p>
+						<p><img class="footer-icon" alt="" src="images/location.svg">13245 – 146 Street NW Edmonton, AB T5L 4S8</p>
 					</div>
 
 					<div class="col col-lg-8 col-md-6 col-sm-6">
@@ -313,11 +334,11 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-12 col-sm-12 text-ottoman">
-						<a href=""><p>Home</p></a>
-						<a href=""><p>Programs</p></a>
+						<a href="index.html"><p>Home</p></a>
+						<a href="programs.html"><p>Programs</p></a>
 						<a href=""><p>Concerts and Events</p></a>
-						<a href=""><p>News</p></a>
-						<a href=""><p>About Us</p></a>
+						<a href="news.html"><p>News</p></a>
+						<a href="about.html"><p>About Us</p></a>
 					</div>
 				</div>
 
@@ -327,8 +348,8 @@
 					</div>
 
 					<div class="col col-lg-2 col-md-6 col-sm-6">
-						<a href="#" class="nav-link">Privacy Policy |</a>
-						<a href="#" class="nav-link">Terms</a>
+						<a href="" class="nav-link">Privacy Policy |</a>
+						<a href="" class="nav-link">Terms</a>
 					</div>
 				</div>
 
