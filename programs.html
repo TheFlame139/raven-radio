@@ -1,13 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head><!-- The head is a container for information ABOUT the page.
+<head><!-- The head is a container for information ABOUT the page.
            Nothing in here appears on the page. The browser reads it, the visitor never sees it. -->
 
 	<!-- Which character set to use. Leave this out and apostrophes turn into garbage. -->
 	<meta charset="utf-8">
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="A local Radio station playing a little bit of everything. Great music. See our schedule is like.">
+	<meta property="og:title" content="Raven Radio Network">
+	<meta property="og:description" content="A local Edmonton Radio station playing a little bit of everything.">
+	<meta property="og:image" content="https://TheFlame139.github.io/raven-radio/images/share.jpg">
+	<meta property="og:url" content="https://TheFlame139.github.io/raven-radio/">
+	<link rel="icon" href="images/favicon.png">
+
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
 	<title>Raven Radio: Programs</title>
 
@@ -31,7 +38,7 @@
 	<header class="container-full mobile">
 		
 		<div class="mobile-logo">
-			<img alt="" src="images/mobile-logo.svg">
+			<img alt="raven radio logo" src="images/mobile-logo.svg">
 		</div>
 
 		<nav class="main-nav">  
@@ -172,12 +179,12 @@
 						<img class="audio-img" src="images/player-img-2.jpg" alt="Voices of Our People cover image art">
 						<div class="player-container">
 								<div class="player-header">
-									<button class="play-btn">&#9654;</button>
+									<button class="play-btn" id="playButton1" aria-label="Play">&#9654;</button>
 								<div class="time-info">
 									<span id="current-time">0:00/3:34</span>
 								</div>
 								<div class="volume-control">
-									<input type="range" min="0" max="100" value="80" class="volume-slider" id="volume-slider">
+									<input type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider1" aria-label="Volume">
 									<span class="speaker-icon">&#x1F50A;</span>
 								</div>
 							</div>
@@ -359,12 +366,12 @@
 						<img class="audio-img" src="images/player-img-3.jpg" alt="In The Presence of Giants Interview cover image">
 						<div class="player-container">
 								<div class="player-header">
-									<button class="play-btn">&#9654;</button>
+									<button class="play-btn" id="playButton2" aria-label="Play">&#9654;</button>
 								<div class="time-info">
 									<span id="current-time">0:00/3:34</span>
 								</div>
 								<div class="volume-control">
-									<input type="range" min="0" max="100" value="80" class="volume-slider" id="volume-slider">
+									<input type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider2" aria-label="Volume">
 									<span class="speaker-icon">&#x1F50A;</span>
 								</div>
 							</div>
@@ -386,19 +393,19 @@
 				</div>	
 
 				<div class="row icons">
-					<div class="col col-lg-2 col-md-6 col-sm-6">
+					<div class="col col-lg-3 col-ml-4 col-md-6 col-sm-6">
 						<p><img class="footer-icon" alt="" src="images/phone.svg"> 780-496-7717</p> 
 						<p><img class="footer-icon" alt="" src="images/location.svg">13245 – 146 Street NW Edmonton, AB T5L 4S8</p>
 					</div>
 
-					<div class="col col-lg-8 col-md-6 col-sm-6">
+					<div class="col col-lg-7 col-ml-6 col-md-6 col-sm-6">
 						<p><img class="footer-icon" alt="" src="images/tiktok.svg"> 89.3.theraven</p>
 						<p><img class="footer-icon" alt="" src="images/facebook.svg"> 893TheRaven</p>
 						<p><img class="footer-icon" alt="" src="images/instagram.svg"> 89.3theraven</p>
 						<p><img class="footer-icon" alt="" src="images/x.svg"> 893theraven</p>
 					</div>
 
-					<div class="col col-lg-2 col-md-12 col-sm-12 text-ottoman">
+					<div class="col col-lg-2 col-ml-2 col-md-12 col-sm-12 text-ottoman">
 						<a href="index.html"><p>Home</p></a>
 						<a href="programs.html"><p>Programs</p></a>
 						<a href=""><p>Concerts and Events</p></a>
@@ -408,13 +415,12 @@
 				</div>
 
 				<div class="row row-align-center row row-justify-between">
-					<div class="col col-lg-10 col-md-6 col-sm-6">
+					<div class="col col-lg-10 col-ml-8 col-md-6 col-sm-6">
 						<p>© 2026. All rights reserved</p> <!--Footer Content-->
 					</div>
 
-					<div class="col col-lg-2 col-md-6 col-sm-6">
-						<a href="" class="nav-link">Privacy Policy |</a>
-						<a href="" class="nav-link">Terms</a>
+					<div class="col col-lg-2 col-ml-4 col-md-6 col-sm-6">
+						<p class="nav-link flex-end">Privacy Policy | Terms</p>
 					</div>
 				</div>
 

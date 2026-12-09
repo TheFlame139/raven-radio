@@ -693,6 +693,10 @@ nav li {
 
 }
 
+.flex-end{
+    text-align: end;
+}
+
 .align-small {
         display: flex;
         flex-direction: row;

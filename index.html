@@ -7,6 +7,13 @@
 	<meta charset="utf-8">
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="A local Radio station playing a little bit of everything. Great music. Indigenous Stories. Latest News.">
+	<meta property="og:title" content="Raven Radio Network">
+	<meta property="og:description" content="A local Edmonton Radio station playing a little bit of everything.">
+	<meta property="og:image" content="https://TheFlame139.github.io/raven-radio/images/share.jpg">
+	<meta property="og:url" content="https://TheFlame139.github.io/raven-radio/">
+	<link rel="icon" href="images/favicon.png">
+
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
 	<title>Raven Radio Network</title>
 
@@ -30,7 +37,7 @@
 	<header class="container-full mobile">
 		
 		<div class="mobile-logo">
-			<img alt="" src="images/mobile-logo.svg">
+			<img alt="raven radio logo" src="images/mobile-logo.svg">
 		</div>
 
 		<nav class="main-nav">  
@@ -92,14 +99,12 @@
 
 								<div class="player-container">
 									<div class="player-header">
-											<label class="player-label" for="playButton">Play</label>
-											<button class="play-btn" id="playButton">&#9654;</button>
+											<button aria-label="Play" class="play-btn" id="playButton">&#9654;</button>
 										<div class="time-info">
 											<span id="current-time">0:00/3:34</span>
 										</div>
 										<div class="volume-control">
-											<label class="player-label" for="volumeSlider">Volume</label>
-											<input type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider">
+											<input aria-label="Volume" type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider">
 											<span class="speaker-icon">&#x1F50A;</span>
 										</div>
 									</div>
