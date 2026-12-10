@@ -24,7 +24,7 @@ footer p, footer li, footer h4 footer a {
 
 }
 
-a {
+a, a:visited{
     text-decoration: none;
 }
 
@@ -82,15 +82,21 @@ p {
 
 }
 
-.p-large {
-    font-size: 24px;
-    font-weight: 700;
-    color: #0E1E1B;    
-}
-
 /* STYLING */
 
+.flex-end{
+    text-align: end;
+}
 
+.align-small {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+}
+
+
+/* HEADER */
 
 nav, li{
     list-style: none;
@@ -98,9 +104,19 @@ nav, li{
 
 }
 
-.hours {
-    list-style: none;
-    padding-left: 0;
+nav ul {
+    display: flex ;
+    justify-content: center;
+    gap: 92px;
+}
+
+nav li {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #C8E3CF;
+    text-decoration: none;
 }
 
 .main-nav{
@@ -127,6 +143,7 @@ nav, li{
     margin: 0;
 }
 
+/* Cards */
 
 .upcoming-card {
     border-radius: 20px;
@@ -171,7 +188,7 @@ nav, li{
 
 .contact-img-wrap {
     width: 100%;
-    aspect-ratio: 4 / 3; /* Slightly wider than 4/5 to match your mockup's photo proportion */
+    aspect-ratio: 4 / 3; 
     overflow: hidden;
 }
 
@@ -186,8 +203,8 @@ nav, li{
     background-color: #0E1E1B;
     position: relative;
     padding-left: 5%;
-    margin-top: -35px; /* Pulls the box up over the bottom of the photo */
-    padding-top: 45px; /* Pushes your text down so the angle doesn't cut it off */
+    margin-top: -35px; 
+    padding-top: 45px; 
     clip-path: polygon(0 35px, 100% 0, 100% 100%, 0 100%);
 }
 
@@ -199,75 +216,11 @@ nav, li{
     border-radius: 16px;
 }
 
-
 .alignment {
     margin-top: 0px;
 }
 
-nav ul {
-    display: flex ;
-    justify-content: center;
-    gap: 92px;
-}
-
-nav li {
-    font-weight: bold;
-}
-
-.nav-link {
-    color: #C8E3CF;
-    text-decoration: none;
-}
-
-.paragraph-small {
-    font-size: 40px;
-    line-height: 120%;
-    font-weight: 700;
-    letter-spacing: -1px;
-    color: #873A47
-}
-
-.logo-img {
-    width: 160px;
-    height: 64px;
-}
-
-/* Sunrise icons */
-.sunrise-1 {        
-    width: 400px;
-    height: 400px;
-}
-
-.sunrise-2 {
-    padding-top: 20px; /* TODO change this */
-    height: 98px;
-}
-/*SVG ICONS*/
-.icon {             
-    width: 84px;
-    height: 84px;
-}
-
-.icon-people {      
-    width: 104px;
-}
-
-.what-our-regulars h2, 
-.what-our-regulars p {
-    color: white;
-}
-
-
-.what-our-regulars p {
-    font-size: 32px;
-    font-style: italic;
-}
-
-.what-our-regulars .name-source {
-    font-size: 16px;
-}
-
-/** BUTTONS **/
+/* BUTTONS */
 .button {
     display: inline-block;
     border-radius: 20px;
@@ -290,10 +243,6 @@ nav li {
     white-space: nowrap;
 }
 
-.line-break {
-    gap: 20px;
-}
-    
 .button:hover {
     background-color: #0E1E1B;
 }
@@ -303,39 +252,7 @@ nav li {
     box-shadow: 0 10px 30px rgba(65, 223, 110, 0.3);
 }
 
-
-.visit-button {
-    background-color: #d2a751;
-    padding: 10px 18px;
-    font-weight: bold;
-}
-
-.card-img-wrap {
-    width: 100%;
-    aspect-ratio: 4/5;
-    border-radius: 300px 300px 0px 0px;
-    overflow: hidden;
-}
-
-.card-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.card-border {
-    border-top: 4px solid #d2a751;
-    border-bottom: 4px solid #d2a751;
-    padding: 24px 0;
-    flex-grow: 1;
-}
-
-.card {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    gap: 24px;
-}
+/* HERO */
 
 .hero-img-about {
     position: relative;
@@ -357,37 +274,44 @@ nav li {
     flex-direction: column;
     justify-content: flex-end;
     align-items: flex-end;
+}
+
+.heading-about{
+    margin-top: 0px;
+    padding-top: 40px;
+}
+
+.listen-live {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #C8E3CF;
+  color: #0E1E1B;
+  padding: 5px 10px 5px 6px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.live-dot {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #E52521;
+  border-radius: 50%;
+  display: block;
+  
+}
+
+.about-hero-margin{
+    margin-top: 0px;
+}
+
+.translation{
+    transform: translateY(-100px);
 
 }
 
-.hero-icon {
-    position: absolute;
-    width: 20%;
-    top: -30%;
-    right: -10%;
-    transform: rotate(-12deg);
-}
-
-.hero-icon-2 {
-    position: absolute;
-    width: 40%;
-    bottom: -60%;
-    left: -24%;
-    transform: rotate(-2deg);
-}
-
-.gradient-1 {
-    width: 100%;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    z-index: 1;
-}
-
-.z-index-2 {
-    position: relative;
-    z-index: 2;
-}
+/* NEWS AND MUSIC GRIDS */
 
 .grid-news {
     display: grid;
@@ -400,6 +324,8 @@ nav li {
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
 }
+
+/* PROGRAM SCHEDULE GRID */
 
 .grid-schedule-header {
     display: grid;
@@ -436,6 +362,8 @@ nav li {
     margin-right: 10px;
 }
 
+/* TEXT COLOR FIXES */
+
 .dark-mode p{
     color: #E9FAEE;
 }
@@ -445,18 +373,14 @@ nav li {
 
 }
 
+/* ALBUM AND NEWS CLIPS AND PLAYER IMG */
+
 .audio-img{
     display: block;
     margin-left: auto;
     margin-right: auto;
     border-radius: 30px;
     margin-bottom: 10%;
-}
-
-
-.heading-about{
-    margin-top: 0px;
-    padding-top: 40px;
 }
 
 .news-clip {
@@ -514,7 +438,7 @@ nav li {
     border-right: 2px solid #0E1E1B;
 }
 
-/**Player audio Section**/
+/* PLAYER AUDIO SECTION */
 .player-container {
   width: 100%;
   max-width: 400px;
@@ -550,7 +474,6 @@ nav li {
   color: rgba(255, 255, 255, 0.7);
   padding: 0px 10px;
 }
-
 
 .controls-container {
   padding: 15px 20px 20px;
@@ -634,7 +557,7 @@ nav li {
     display: none;
 }
 
-/**HAMBURGER MOBILE MENU**/
+/* HAMBURGER MOBILE MENU */
 
 .hamburger {
     display: none;
@@ -655,55 +578,7 @@ nav li {
     display: none;
 }
 
-.player-label{ 
-    width: 0px;
-    height: 0px;
-    padding: 0;
-    margin: -1px;
-}
-
-
-.listen-live {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  background-color: #C8E3CF;
-  color: #0E1E1B;
-  padding: 5px 10px 5px 6px;
-  border-radius: 999px;
-  margin-bottom: 10px;
-  font-style: italic;
-}
-
-.live-dot {
-  width: 1.5rem;
-  height: 1.5rem;
-  background-color: #E52521;
-  border-radius: 50%;
-  display: block;
-  
-}
-
-.about-hero-margin{
-    margin-top: 0px;
-}
-
-.translation{
-    transform: translateY(-100px);
-
-}
-
-.flex-end{
-    text-align: end;
-}
-
-.align-small {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-    }
-
+/* MEDIA QUERIES */
 
 @media screen and (max-width: 1404px) and (min-width: 1280px) { 
     .grid-schedule-header {
@@ -801,8 +676,6 @@ nav li {
         white-space: nowrap;
     }
 
-   
-
     .align-end{
         display: flex;
         flex-direction: column;
@@ -843,8 +716,6 @@ nav li {
         align-items: center;
         justify-content: space-between;
     }
-
-    
 }
 
 @media screen and (max-width: 480px){
