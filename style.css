@@ -252,6 +252,10 @@ nav li {
     box-shadow: 0 10px 30px rgba(65, 223, 110, 0.3);
 }
 
+.button-border{
+    border: 2px solid #E9FAEE
+}
+
 /* HERO */
 
 .hero-img-about {
